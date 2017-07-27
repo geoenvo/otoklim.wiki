@@ -16,6 +16,8 @@ Otoklim is developed under QGIS 2.18 environment (Las Palmas). We recomend you t
 * `cd "c:\Users\"username"\.qgis2\python\plugins"`
 * `git clone "https://github.com/geoenvo/otoklim.git" Otoklim`
 * Run QGIS Desktop as administrator
+* Go to "Plugins" Menu > "Manage & Install Plugins..."
+* Go to "Installed" and ensure the "Otoklim" plugins is active (checked)
 
 ### 3. Installation from QGIS Plugins Menu:
 
