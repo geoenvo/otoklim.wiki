@@ -1,4 +1,6 @@
-Last update: 20170714
+Last update: 20170727 (by @mf4dl1)
+
+Otoklim is developed under QGIS 2.18 environment (Las Palmas). We recomend you to Download the latest version of QGIS before installing this plugin. This plugin require Grass, so please ensure the grass is active.
 
 ### 1. Manual Installation:
 * Download and Install QGIS (http://www.qgis.org/en/site/forusers/download.html)
@@ -11,8 +13,8 @@ Last update: 20170714
 * Download and Install QGIS (http://www.qgis.org/en/site/forusers/download.html)
 * Download and Install GIT (https://git-scm.com/downloads)
 * Open Git CMD, do following command:
-* `cd C:\Users\"username"\.qgis2\python\plugins`
-* `git clone https://github.com/geoenvo/otoklim.git Otoklim`
+* `cd "c:\Users\"username"\.qgis2\python\plugins"`
+* `git clone "https://github.com/geoenvo/otoklim.git" Otoklim`
 * Run QGIS Desktop as administrator
 
 ### 3. Installation from QGIS Plugins Menu:
